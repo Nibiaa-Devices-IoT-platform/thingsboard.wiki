@@ -1,4 +1,4 @@
-### Java, spring
+### Tech stack: Java, Spring, Angular, TypeScript
 * https://www.geeksforgeeks.org/introduction-to-spring-framework/
 * https://spring.io/guides/gs/spring-boot/
 * https://angular.io/docs
