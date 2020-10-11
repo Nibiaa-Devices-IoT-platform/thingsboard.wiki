@@ -52,5 +52,6 @@ java -jar application/target/thingsboard-3.2.0-SNAPSHOT-boot.jar
 
 # And, optionally run server with hot UI reloading on http://localhost:4200
 cd ui-ngx
-mvn clean install -P yarn-start
+mvn clean install
+yarn start
 ```
