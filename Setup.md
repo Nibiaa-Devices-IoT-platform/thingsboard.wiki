@@ -2,11 +2,8 @@
   * WSL2 for Linux 
   * Dual boot with Window
 
-* Install git if not installed already
-
-* Install Postgres
-  * https://wiki.postgresql.org/wiki/Detailed_installation_guides
-  * https://help.ubuntu.com/community/PostgreSQL
+* [Setup Git and Github](https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard/wiki/To-read#git-and-github)
+* [Install Postgres](https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard/wiki/To-read#postgres)
 
 * Install JDK
 ```
