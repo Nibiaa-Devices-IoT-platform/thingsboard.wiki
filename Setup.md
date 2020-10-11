@@ -50,7 +50,7 @@ sudo ./install_dev_db.sh
 # Run server on http://localhost:8080
 java -jar application/target/thingsboard-3.2.0-SNAPSHOT-boot.jar
 
-# Or, optionally run server with hot UI reloading
+# And, optionally run server with hot UI reloading
 cd ui-ngx
-mvn clean install -P npm-start
+mvn clean install -P yarn-start
 ```
