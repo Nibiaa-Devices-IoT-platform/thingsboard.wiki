@@ -6,6 +6,7 @@
 
 * [Setup Git and Github](https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard/wiki/To-read#git-and-github)
 * [Install Postgres](https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard/wiki/To-read#postgres)
+* [Install Redis](https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard/wiki/To-read#redis)
 
 * Install JDK
 ```
