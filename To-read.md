@@ -1,3 +1,9 @@
+### Java, spring
+* https://www.geeksforgeeks.org/introduction-to-spring-framework/
+* https://spring.io/guides/gs/spring-boot/
+* https://angular.io/docs
+* https://www.typescriptlang.org/
+
 ### Maven
 * https://javapapers.com/jee/maven-in-10-minutes/
 * https://www.marcobehler.com/guides/mvn-clean-install-a-short-guide-to-maven
