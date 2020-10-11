@@ -9,3 +9,5 @@ Postgres
 Thingsboard CE
 * https://thingsboard.io/docs/user-guide/install/building-from-source/
 * https://thingsboard.io/docs/user-guide/contribution/how-to-contribute/
+* https://thingsboard.io/docs/user-guide/contribution/widgets-development/
+* https://thingsboard.io/docs/user-guide/contribution/rule-node-development/
