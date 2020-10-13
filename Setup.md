@@ -3,6 +3,7 @@
 * Set-up Ubuntu 1804/2004 Linux desktop environment
   * WSL2 for Linux 
   * Dual boot with Window
+  * VirtualBox
 
 * [Setup Git and Github](https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard/wiki/To-read#git-and-github)
 * [Install Postgres](https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard/wiki/To-read#postgres)
