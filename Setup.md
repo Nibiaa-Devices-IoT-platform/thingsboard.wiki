@@ -57,7 +57,7 @@ sudo chmod 755 install_dev_db.sh
 sudo ./install_dev_db.sh
 
 
-# Run server on http://localhost:8080
+# Run server (from the root directory of the app) on http://localhost:8080
 java -jar application/target/thingsboard-3.2.0-SNAPSHOT-boot.jar
 
 
