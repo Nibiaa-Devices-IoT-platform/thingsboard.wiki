@@ -33,7 +33,10 @@ sdk install maven
 
 ```
 # Get code
+# upload SSH key to Github account and clone the app
 git clone git@github.com:Nibiaa-Devices-IoT-platforn/thingsboard.git
+# if not and don't want to, use HTTPS
+git clone https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard.git
 
 # Install dependencies
 cd thingsboard
