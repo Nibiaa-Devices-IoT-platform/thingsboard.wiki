@@ -35,25 +35,31 @@ sdk install maven
 # Get code
 # upload SSH key to Github account and clone the app
 git clone git@github.com:Nibiaa-Devices-IoT-platforn/thingsboard.git
+
 # if not and don't want to, use HTTPS
 git clone https://github.com/Nibiaa-Devices-IoT-platforn/thingsboard.git
+
 
 # Install dependencies
 cd thingsboard
 mvn clean install -DskipTests
+
 
 # Set-up DB
 psql -U postgres -d postgres -h 127.0.0.1 -W
 CREATE DATABASE thingsboard;
 \q
 
+
 # Seed DB
 cd application/target/bin/install
 sudo chmod 755 install_dev_db.sh
 sudo ./install_dev_db.sh
 
+
 # Run server on http://localhost:8080
 java -jar application/target/thingsboard-3.2.0-SNAPSHOT-boot.jar
+
 
 # And, optionally run server with hot UI reloading on http://localhost:4200
 cd ui-ngx
